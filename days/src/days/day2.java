@@ -1,4 +1,4 @@
-package day2;
+package days;
 
 import util.InputParser;
 
@@ -30,7 +30,6 @@ public class day2 {
         //I think I should start by treating the input string as an List of characters so we can loop it?
         char currentChar = 'r';
 
-        System.out.println(input);
         for(char c : instructions){
             int currentTrackIndex = track.indexOf(currentChar);
             int targetTrackIndex = track.indexOf(c);
