@@ -10,5 +10,5 @@ void main() {
     System.out.println("-----");
     System.out.println("Day 2");
     System.out.println("-----");
-    System.out.println("Part 1: "+day2.answer());
+    System.out.println("Part 1: "+day2.answer()+" | Part 2: "+day2.answer2());
 }
